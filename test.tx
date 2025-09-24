@@ -1,0 +1,8 @@
+<html>
+
+<body>
+    <div id="d1">Conteudo Original</div>
+    <button onclick="Alterar()">Clique Aqui</button>
+</body>
+
+</html>
